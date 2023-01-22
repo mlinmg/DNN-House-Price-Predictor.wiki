@@ -24,8 +24,8 @@ The filelds(labels) used for this project are:
 ***
 ## Preprocessing of the data
 
-The dataset file is preprocessed by the script called _DatasetPreprocessing.py_, the main functions of the script are:
-Substitution of all the letters/symbols in the only numeric fields
-Checking for rows with foundamentals labels empty, and deleting them
-Filling the remainig rows empty labels by different method such as mean or Med
-Adding for each data the main activities near them, by calling the google map API and retrieving the fist two elements by distance
+1. The dataset file is preprocessed by the script called _DatasetPreprocessing.py_, the main functions of the script are:
+2. Substitution of all the letters/symbols in the only numeric fields
+3. Checking for rows with foundamentals labels empty, and deleting them
+4. Filling the remainig rows empty labels by different method such as mean or Med
+5. Adding for each data the main activities near them, by calling the google map API and retrieving the fist two elements by distance
