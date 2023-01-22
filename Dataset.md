@@ -1,4 +1,4 @@
-**The dataset used in this project is scraped off the main italian real estate website.**
+**The dataset used in this project is scraped off the main italian real estate website. All the price are scraped during the timeframe 12/22 - 2/23**
 ***
 
 ## Description of the dataset
