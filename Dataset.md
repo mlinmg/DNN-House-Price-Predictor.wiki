@@ -1,4 +1,4 @@
-**The dataset used in this project is scraped off a famous italian real estate website.**
+**The dataset used in this project is scraped off the main italian real estate website.**
 ***
 
 ## Description of the dataset
