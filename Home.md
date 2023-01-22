@@ -1,5 +1,7 @@
 # Welcome to the Deep House Price Identifier Wiki!
 
+***
+
 This project aims to develop a deep neural network that can accurately predict the price of a house based on a variety of factors such as location, square footage, and number of bedrooms.
 
 The model will be trained on a dataset of historical housing prices and will use supervised learning techniques to make predictions on new data.
